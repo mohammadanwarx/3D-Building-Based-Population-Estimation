@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+.env.*
+
+# Data
+data/
+*.csv
+*.gpkg
+*.shp
+
+# VSCode
+.vscode/
